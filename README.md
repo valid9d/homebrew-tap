@@ -2,10 +2,7 @@
 
 Homebrew packages for [Valid9](https://www.valid9.com) customer tools.
 
-The first `v9` cask (the Valid9 customer CLI) is being prepared. It will be added here after its signed
-Mac downloads have been published and tested. There is no installable cask yet.
-
-The planned command, **after the first release**, is:
+The `v9` cask installs the Valid9 customer CLI (currently a pre-release, 0.1.0-alpha.2):
 
 ```sh
 brew install --cask valid9d/tap/v9
@@ -13,7 +10,7 @@ brew install --cask valid9d/tap/v9
 
 The tap downloads versioned customer binaries from
 [valid9d/v9cli](https://github.com/valid9d/v9cli/releases) and verifies their
-SHA-256 checksums. Mac binaries will be signed and notarized. Installing the
+SHA-256 checksums. Mac binaries are signed by Valid9 LLC and notarized by Apple. Installing the
 CLI does not grant access to any organization; sign in with your Valid9 account.
 
 [CLI guide](https://www.valid9.com/docs/cli/) · hello@valid9.com
